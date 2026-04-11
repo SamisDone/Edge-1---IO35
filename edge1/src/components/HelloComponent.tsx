@@ -1,3 +1,4 @@
+import HookUseState from "./HookUseState"
 import NestedComponent from "./nested-component/NestedComponent"
 
 function HelloComponent() {
@@ -5,6 +6,7 @@ function HelloComponent() {
     <div>
         <h1>Hello, People</h1>
         <NestedComponent />
+        <HookUseState />
     </div>
   )
 }
